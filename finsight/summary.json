@@ -1,0 +1,43 @@
+{
+  "meta": {
+    "invoice_count": 12000,
+    "payment_rows": 12064,
+    "unique_payments": 12011,
+    "vendor_count": 80,
+    "invoice_total": 299414440,
+    "payment_total": 299684470,
+    "duplicate_rows": 53,
+    "review_cases": 340,
+    "gross_discrepancy": 3466990,
+    "high": 80,
+    "clean_checks": 5,
+    "dataset": "Deterministic fictional dataset",
+    "method": "Rule-based review priorities, not fraud determinations"
+  },
+  "rule_counts": {
+    "Unmatched payment": 20,
+    "Missing payment": 69,
+    "Payment amount mismatch": 151,
+    "Multiple payment IDs": 60,
+    "Duplicate input row": 53,
+    "Unusually large invoice": 47
+  },
+  "priority": {
+    "High": 80,
+    "Low": 100,
+    "Medium": 160
+  },
+  "monthly": {
+    "2026-01": 29411995,
+    "2026-02": 25169385,
+    "2026-03": 27913330,
+    "2026-04": 25640075,
+    "2026-05": 27511565,
+    "2026-06": 27407880,
+    "2026-07": 27987130,
+    "2026-08": 29360835,
+    "2026-09": 25819565,
+    "2026-10": 27123710,
+    "2026-11": 26068970
+  }
+}
