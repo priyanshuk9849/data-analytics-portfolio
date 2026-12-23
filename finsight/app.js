@@ -50,7 +50,7 @@ function launch(D){
  card('Review cases',nf(m.review_cases),nf(m.high)+' high-priority cases')+
  card('Gross discrepancy',fmt(m.gross_discrepancy),'Absolute differences; not proven losses');
  const months=Object.entries(D.monthly);const max=Math.max(...months.map(x=>x[1]));
- $('trend').innerHTML=months.map(([k,v])=>'<div class="month" title="'+esc(k+' '+fmt(v))+'"><span class="amount">'+esc((v/10000000).toFixed(2)+'Cr')+'</span><div aria-label="'+esc(k+' '+fmt(v))+'" class="vbar" style="height:'+Math.round(100*v/max)+'%"></div><span>'+esc(k.slice(5))+'</span></div>').join('');
+ $('trend').innerHTML=months.map(([k,v])=>'<div class="month" title="'+esc(k+' '+fmt(v))+'"><span class="amount">'+esc((v/10000000).toFixed(2)+'Cr')+'</span><div aria-label="'+esc(k+' '+fmt(v))+'" class="vbar" style="height:'+Math.round(78*v/max)+'%"></div><span>'+esc(k.slice(5))+'</span></div>').join('');
  const colors={High:'highbg',Medium:'mediumbg',Low:'lowbg'};
  const priorities=['High','Medium','Low'];
  $('priority').innerHTML='<div class="priority-total">'+nf(m.review_cases)+'</div><p>Cases prioritized for manual review</p><div class="stack" aria-label="Priority distribution">'+priorities.map(k=>'<span title="'+esc(k+': '+(D.priority[k]||0))+'" class="'+colors[k]+'" style="width:'+100*(D.priority[k]||0)/m.review_cases+'%"></span>').join('')+'</div><div class="legend">'+priorities.map(k=>'<span><i class="priority-dot '+colors[k]+'"></i>'+k+' '+nf(D.priority[k]||0)+'</span>').join('')+'</div><p style="margin-top:18px">Scores combine documented rules; they do not estimate fraud probability.</p>';

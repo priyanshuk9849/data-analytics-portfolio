@@ -50,7 +50,7 @@ def run():
  monthly=invoices.assign(month=invoices.invoice_date.str[:7]).groupby('month').invoice_amount.sum().to_dict()
  assert sum(monthly.values())==int(invoices.invoice_amount.sum())
  priority=df.groupby('priority').size().to_dict()
- ven=df.groupby('vendor').agg(cases=('id','count'),exposure=('difference',lambda v:v.abs().sum())).sort_values(['cases','exposure'],ascending=False).head(8)
+ ven=df[df.vendor!='Unassigned'].groupby('vendor').agg(cases=('id','count'),exposure=('difference',lambda v:v.abs().sum())).sort_values(['cases','exposure'],ascending=False).head(8)
  data={'meta':{'invoice_count':len(invoices),'payment_rows':len(payments),'unique_payments':len(payments.drop_duplicates('payment_id')),
     'vendor_count':len(vendors),'invoice_total':int(invoices.invoice_amount.sum()),'payment_total':int(results.paid_amount.sum()),
     'duplicate_rows':dup,'review_cases':len(rows),'gross_discrepancy':sum(abs(x['difference']) for x in rows),
