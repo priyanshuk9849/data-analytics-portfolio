@@ -1,0 +1,1 @@
+Synthetic training scenario, not actual financial activity. 200 orders, 1 duplicated payment record, 194 matched orders, 3 missing payments, 3 payment amount mismatches and 1 orphan payment. Exceptions require human review; they are not proof of fraud.

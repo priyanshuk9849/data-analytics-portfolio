@@ -1,0 +1,5 @@
+status,records,net_difference
+Amount mismatch,3,300.0
+Matched,194,0.0
+Missing payment,3,-4250.0
+Orphan payment,1,750.0

@@ -1,0 +1,1 @@
+Sample output, synthetic only. Orders=400; revenue INR 1,093,750; gross profit INR 404,670; average order value INR 2,734.38. Highest revenue category: Electronics. Revenue is reconciled across monthly, category and region totals.

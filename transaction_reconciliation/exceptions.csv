@@ -1,0 +1,8 @@
+order_id,order_date,order_amount,channel,payment_amount,difference,status
+M0017,2026-11-30,790.0,UPI,,-790.0,Missing payment
+M0033,2026-11-20,240.0,Card,340.0,100.0,Amount mismatch
+M0066,2026-11-27,2170.0,Card,,-2170.0,Missing payment
+M0087,2026-11-10,500.0,UPI,600.0,100.0,Amount mismatch
+M0145,2026-11-19,360.0,UPI,460.0,100.0,Amount mismatch
+M0179,2026-11-21,1290.0,Card,,-1290.0,Missing payment
+UNKNOWN,,,,750.0,750.0,Orphan payment
